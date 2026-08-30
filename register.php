@@ -1,7 +1,7 @@
 <?php
 require_once "connect.php";
 ?>
-<link rel="stylesheet" href="register.css">
+<link rel="stylesheet" href="./css/register.css">
 <form method="POST">
     <label>name</label><br>
     <input type="text" name="userName" required><br><br>
